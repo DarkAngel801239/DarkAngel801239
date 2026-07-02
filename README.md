@@ -1,89 +1,24 @@
-# Hi, I'm Manish 👋
+# 💫 About Me:
+Hi, I'm Manish 👋<br>Student Developer | Linux Enthusiast | Aspiring Cybersecurity Researcher<br>I'm a student developer passionate about software development, Linux systems, cybersecurity, and open-source technologies. I enjoy building projects, learning new technologies, and solving technical challenges.<br><br>🚀 About Me<br>💻 Learning Full-Stack Web Development<br>🐧 Experienced Linux user<br>🔐 Interested in Cybersecurity and Ethical Hacking<br>🌱 Always learning and improving my skills<br>🤝 Open to collaborating on interesting projects<br>🛠️ Tech Stack<br>Languages & Web Development<br>JavaScript<br>HTML<br>CSS<br>Node.js<br>MongoDB<br>Tools & Technologies<br>Git<br>GitHub<br>Linux<br>VirtualBox<br>WSL<br>Docker<br>Cybersecurity & Networking<br>Wireshark<br>Burp Suite<br>Nmap<br>OSINT Tools<br>Capture The Flag (CTF) Challenges<br>🐧 Linux Experience<br>Daily-driven Arch Linux-based distributions, including BlackArch Linux<br>Comfortable working entirely from the command line<br>Package management and system configuration<br>Development environment setup and customization<br>Virtual machine management with VirtualBox<br>Linux development workflows using WSL<br>📚 Currently Learning<br>Data Structures & Algorithms<br>Backend Development<br>Full-Stack Web Development<br>Open Source Contribution<br>Cybersecurity Concepts<br>🎯 Goals for 2026<br>Build production-ready full-stack applications<br>Contribute to more open-source projects<br>Deepen my Linux and cybersecurity knowledge<br>Earn a software development or cybersecurity internship<br>Continue developing strong problem-solving skills<br>📊 GitHub Stats<br>📫 Connect With Me<br>GitHub: @DarkAngel801239
 
-### Student Developer | Linux Enthusiast | Aspiring Cybersecurity Researcher
 
-I'm a student developer passionate about software development, Linux systems, cybersecurity, and open-source technologies. I enjoy building projects, learning new technologies, and solving technical challenges.
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Bitwarden](https://img.shields.io/badge/bitwarden-%23175DDC.svg?style=for-the-badge&logo=bitwarden&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=DarkAngel801239&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=DarkAngel801239&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=DarkAngel801239&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
----
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=DarkAngel801239&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-## 🚀 About Me
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-* 💻 Learning Full-Stack Web Development
-* 🐧 Experienced Linux user
-* 🔐 Interested in Cybersecurity and Ethical Hacking
-* 🌱 Always learning and improving my skills
-* 🤝 Open to collaborating on interesting projects
-
----
-
-## 🛠️ Tech Stack
-
-### Languages & Web Development
-
-* JavaScript
-* HTML
-* CSS
-* Node.js
-* MongoDB
-
-### Tools & Technologies
-
-* Git
-* GitHub
-* Linux
-* VirtualBox
-* WSL
-* Docker
-
-### Cybersecurity & Networking
-
-* Wireshark
-* Burp Suite
-* Nmap
-* OSINT Tools
-* Capture The Flag (CTF) Challenges
+### 🔝 Top Contributed Repo
+![](https://github-contributor-stats.vercel.app/api?username=DarkAngel801239&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+[![](https://komarev.com/ghpvc/?username=DarkAngel801239&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🐧 Linux Experience
-
-* Daily-driven Arch Linux-based distributions, including BlackArch Linux
-* Comfortable working entirely from the command line
-* Package management and system configuration
-* Development environment setup and customization
-* Virtual machine management with VirtualBox
-* Linux development workflows using WSL
-
----
-
-## 📚 Currently Learning
-
-* Data Structures & Algorithms
-* Backend Development
-* Full-Stack Web Development
-* Open Source Contribution
-* Cybersecurity Concepts
-
----
-
-## 🎯 Goals for 2026
-
-* Build production-ready full-stack applications
-* Contribute to more open-source projects
-* Deepen my Linux and cybersecurity knowledge
-* Earn a software development or cybersecurity internship
-* Continue developing strong problem-solving skills
-
----
-
-## 📊 GitHub Stats
-
----
-
-## 📫 Connect With Me
-
-* GitHub: @DarkAngel801239
-
----
-
-> "Learning by building, growing through contribution."
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
